@@ -2,6 +2,10 @@
 
 ---
 
+> **Backup/clone of [MarshMeadow/pinterest-morphed](https://github.com/MarshMeadow/pinterest-morphed)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 # 📌 Pinterest Morphed
 
 <p align="center">
